@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Editor
+.vscode/
+.idea/
+
+# Archivos temporales y copias
+*.log
+*.tmp
+*.swp
+*~
+*.zip
+
+# Dependencias y variables de entorno
+node_modules/
+.env
