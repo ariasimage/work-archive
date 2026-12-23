@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+    <head>
+
+        <title>Register HELLO!</title>
+       <meta name="description" content="">
+
+        <!-- Codificación -->
+        <meta charset="UTF-8">
+
+        <!-- Estilos -->
+       <link type="text/css" rel="stylesheet" href="css/bootstrap.min.css">             
+        <link type="text/css" rel="stylesheet" href="css/style.css">                     
+
+        <!-- Responsive -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+
+        <!-- Robots -->
+        <meta name="robots"  content="index,follow">                     
+      
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Create your account</h1>
+            </header> 
+            <div class="center">
+                <div class="social_google">
+                    <a href=""><img src="img/google.png"> Continue with Google</a>
+                </div>
+                <div class="social_facebook">
+                    <a href=""><img src="img/facebook.png"> Continue with Facebook</a>
+                </div>
+            </div>
+            <div class="red_line">
+                <span>or</span>
+            </div> 
+                <form action="" method="POST">
+                    <div id="tabla-formulario">
+                        <div class="full">      
+                            <label for="Email"></label>
+                            <input placeholder="Email*" name="femail" type="text" id="tabla">
+                        </div>
+                        <div id="alerta">
+                            <p>This field is mandatory</p>
+                        </div>
+                        <div class="flexiplexy">
+                            <div class="half_code">
+                                <label for="Password"></label>
+                                <input  placeholder="Password*" TYPE="password" name="password" type="text" id="tabla">
+                                <div id="alerta">
+                                    <p>This field is mandatory</p>
+                                </div>
+                            </div>
+                            <div class="half_code">
+                                <label for="Password"></label>
+                                 <input  placeholder="Re-enter password*" TYPE="password" name="password" type="text" id="tabla">
+                                 <div id="alerta">
+                                    <p>This field is mandatory</p>
+                                </div>
+                            </div>
+                            <div id="alerta">
+                                <p>The entered passwords do not match</p>
+                            </div>
+                        </div>
+                        <div class="flexiplexy">
+                            <div class="half_code">
+                                <label for="First Name"></label>
+                                <input placeholder="First Name*" name="ffirstname" type="text"  id="tabla">
+                                <div id="alerta">
+                                    <p>This field is mandatory</p>
+                                </div>
+                            </div>
+                            <div class="half_code">
+                                <label for="Last Name"></label>
+                                <input placeholder="Last Name*" name="flastname" type="text"  id="tabla">
+                                <div id="alerta">
+                                    <p>This field is mandatory</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flexiplexy">
+                            <div class="third_code">
+                                <label for="year"></label>
+                                <select class="form-control" id="tabla">
+                                    <option value="yyyy">Year of Birth*</option>
+                                    <option value="01">01</option>
+                                    <option value="02">02</option>
+                                    <option value="03">03</option>
+                                    <option value="04">04</option>
+                                    <option value="05">05</option>
+                                    <option value="06">06</option>
+                                    <option value="07">07</option>
+                                </select>
+                                <label for="year"></label>
+                                <div id="alerta">
+                                    <p>This field is mandatory</p>
+                                </div>
+                            </div>
+                            <div class="gender_code">
+                                <label for="gender"></label>
+                                <select class="form-control" id="tabla">
+                                    <option value="gender">Gender*</option>
+                                    <option value="01">Male</option>
+                                    <option value="02">Female</option>
+                                    <option value="02">Prefer not to say</option>
+                                </select>
+                                <label for="year"></label>
+                                <div id="alerta">
+                                    <p>This field is mandatory</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="m-top-one">
+                            <input class="square" id="box1" type="checkbox" />
+                            <label class="accept_policy" for="box1">I accept hellomagazine.com’s <a href="https://www.hellomagazine.com/privacy-policy.html" target="_blank"> privacy policy </a>and <a href="https://www.hellomagazine.com/cookies.html" target="_blank"> use of cookies </a>and agree to the <a href="https://www.hellomagazine.com/subscription-terms-conditions.html" target="_blank"> terms of use*</a></label>
+                            <div id="alerta">
+                                <p>This field is mandatory</p>
+                            </div>
+                        </div>
+                        <div class="m-top">
+                            <input class="square" id="box2" type="checkbox" />
+                            <label class="receive_news" for="box2">I agree that HELLO! can contact me to inform me of exclusive promotions and to offer me its products and services, both general and personalised, via all methods of communication, including telephone.</label>
+                        </div>
+                        <div class="m-top">
+                            <input class="square" id="box3" type="checkbox" />
+                            <label class="consent" for="box3">I consent to receiving commercial communications about products and services offered by third parties.</label>
+                        </div>
+                        <div class="center">
+                            <button name="registro" type="submit" id="register_button">register</button>
+                        </div>
+                    </div>   
+                </form>
+                <article class="account_benefits">
+                    <h2>Already have a HELLO! account? <a class="sign_in" href="#"> Sign in</a></h2>
+                </article> 
+        </div>
+    </body>
+</html>

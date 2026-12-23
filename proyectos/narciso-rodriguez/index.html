@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Formulario — Narciso Rodríguez</title>
+    <meta name="description" content="Solicita tu muestra gratuita del nuevo perfume de Narciso Rodríguez.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+    <meta name="robots" content="index,follow">
+    <link type="text/css" rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="page">
+
+        <header class="page-header">
+            <h1>¿Quieres probarlo?</h1>
+            <div class="logo">
+                <img src="img/logo.png" alt="Narciso Rodríguez">
+            </div>
+        </header>
+
+        <main class="page-main">
+
+            <div class="narciso">
+                <img src="img/perfume.png" alt="Perfume Narciso Rodríguez">
+            </div>
+
+            <div class="form-wrap">
+                <form action="/enviar-formulario" method="POST" novalidate>
+                    <div class="background__image" aria-hidden="true">
+                        <img src="img/flores-formulario.png" alt="">
+                    </div>
+
+                    <div class="formulario">
+                        <h2>Introduce tus datos:</h2>
+                        <p class="required-note">Los campos marcados con <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> son obligatorios.</p>
+                    </div>
+
+                    <div class="form-fields">
+
+                        <label for="fnombre">Nombre: <span class="required-star" aria-hidden="true">*</span></label>
+                        <input name="fnombre" type="text" id="fnombre"
+                               autocomplete="given-name" required
+                               aria-required="true">
+
+                        <label for="fapellido">Apellidos: <span class="required-star" aria-hidden="true">*</span></label>
+                        <input name="fapellido" type="text" id="fapellido"
+                               autocomplete="family-name" required
+                               aria-required="true">
+
+                        <label for="femail">Correo electrónico: <span class="required-star" aria-hidden="true">*</span></label>
+                        <input name="femail" type="email" id="femail"
+                               autocomplete="email" required
+                               aria-required="true">
+
+                        <fieldset class="fieldset-fecha">
+                            <legend>Fecha de nacimiento:</legend>
+                            <div class="fecha-wrap">
+                                <div class="fecha-field">
+                                    <label for="fdia" class="sr-only">Día</label>
+                                    <input class="fecha" placeholder="DD" name="fdia" type="text"
+                                           id="fdia" maxlength="2"
+                                           inputmode="numeric" pattern="\d{1,2}"
+                                           aria-label="Día">
+                                </div>
+                                <div class="fecha-field">
+                                    <label for="fmes" class="sr-only">Mes</label>
+                                    <input class="fecha" placeholder="MM" name="fmes" type="text"
+                                           id="fmes" maxlength="2"
+                                           inputmode="numeric" pattern="\d{1,2}"
+                                           aria-label="Mes">
+                                </div>
+                                <div class="fecha-field">
+                                    <label for="fanyo" class="sr-only">Año</label>
+                                    <input class="fecha" placeholder="AAAA" name="fanyo" type="text"
+                                           id="fanyo" maxlength="4"
+                                           inputmode="numeric" pattern="\d{4}"
+                                           aria-label="Año">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <label for="fdireccion">Dirección:</label>
+                        <input name="fdireccion" type="text" id="fdireccion"
+                               autocomplete="street-address">
+
+                        <div class="row-half">
+                            <div class="half">
+                                <label for="fportal">Portal / Nº:</label>
+                                <input name="fportal" type="text" id="fportal"
+                                       inputmode="numeric">
+                            </div>
+                            <div class="half">
+                                <label for="fcodigopostal">Código Postal:</label>
+                                <input name="fcodigopostal" type="text" id="fcodigopostal"
+                                       autocomplete="postal-code"
+                                       inputmode="numeric" pattern="\d{5}" maxlength="5">
+                            </div>
+                        </div>
+
+                        <div class="row-half">
+                            <div class="half">
+                                <label for="fciudad">Ciudad:</label>
+                                <input name="fciudad" type="text" id="fciudad"
+                                       autocomplete="address-level2">
+                            </div>
+                            <div class="half">
+                                <label for="fprovincia">Provincia:</label>
+                                <input name="fprovincia" type="text" id="fprovincia"
+                                       autocomplete="address-level1">
+                            </div>
+                        </div>
+
+                        <label for="fpais">País:</label>
+                        <input name="fpais" type="text" id="fpais"
+                               autocomplete="country-name">
+
+                        <div class="checkbox-wrap">
+                            <input id="box1" name="fcesion" type="checkbox" value="1" required aria-required="true">
+                            <label class="BPI" for="box1">
+                                Acepto ceder mis datos a
+                                <a href="#" target="_blank" rel="noopener noreferrer">BPI</a>
+                                <span class="required-star" aria-hidden="true">*</span>
+                            </label>
+                        </div>
+
+                        <div class="submit-wrap">
+                            <button name="registro" type="submit">Enviar</button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

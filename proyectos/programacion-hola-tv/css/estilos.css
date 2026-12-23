@@ -1,0 +1,346 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #2D2D34;
+    font-family: 'Montserrat', Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.page-header {
+    text-align: center;
+}
+
+.logo_header {
+    width: 65%;
+    margin: 0 auto;
+    padding: 0.75rem 0 0.25rem;  /* 1.2→0.75 | 0.4→0.25 */
+}
+
+.logo_header svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.logo-header__link:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+.subtitle {
+    font-size: 0.75rem;          
+    font-weight: 400;
+    color: #D8D8D8;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+h2.programacion {
+    font-size: 2rem;            
+    font-weight: 400;
+    text-align: center;
+    text-transform: uppercase;
+    color: #fff;
+    letter-spacing: 3px;
+    padding: 2rem 0;
+}
+
+h3.programacion_subhead {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 1.2rem;            
+    font-weight: 400;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 1.5rem 0;        
+}
+
+.svg__logo-short {
+    width: 20px;                
+    height: 24px;
+    flex-shrink: 0;
+    color: #cb0000;
+}
+
+.grid-estrenos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;                
+}
+
+.thumb-wrap {
+    position: relative;
+    line-height: 0;
+}
+
+.thumb-wrap img {
+    width: 100%;
+}
+
+.grid-estrenos figcaption h4 {
+    font-size: 0.875rem;         
+    font-weight: 400;
+    color: #fff;
+    letter-spacing: 1px;
+    margin-top: 0.25rem;      
+}
+
+.grid-estrenos figcaption p {
+    font-size: 0.7rem;           
+    font-weight: 400;
+    color: #fff;
+    letter-spacing: 1px;
+    margin: 0.3rem 0 1.25rem;   
+}
+
+.watch-now {
+    color: #fff;
+    text-transform: uppercase;
+    border: 1px solid #fff;
+    padding: 2px 5px;
+    font-size: 0.65rem;           
+    margin-top: 0.25rem;         
+}
+
+.watch-now a {
+    color: #fff;
+    cursor: pointer;
+}
+
+.watch-now a:focus-visible,
+.watch-now_trailer a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.icono_play {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    width: 28px;
+    pointer-events: none;
+}
+
+.icono_play img {
+    width: 100%;
+}
+
+.lista-programas {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;                    
+}
+
+.programa-item {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.watch_images img {
+    width: 100%;
+}
+
+.text_images {
+    margin-top: 0.95rem;         
+}
+
+.text_images .button {
+    text-transform: uppercase;
+    padding: 4px 8px;            
+    font-size: 0.875rem;        
+    font-weight: 400;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+.text_images .button a {
+    color: #fff;
+    cursor: pointer;
+}
+
+.text_images h4 {
+    font-size: 1.1rem;         
+    font-weight: 400;
+    text-transform: uppercase;
+    display: inline-block;
+    letter-spacing: 1px;
+    vertical-align: top;
+    margin-left: 0.2rem;         
+    margin-top: 0.3rem;         
+}
+
+.text_images p {
+    color: #fff;
+    font-size: 0.75rem;         
+    font-weight: 400;
+    line-height: 1.8;            
+    letter-spacing: 0.5px;      
+    margin-top: 0.5rem;
+}
+
+.watch-now_trailer {
+    color: #fff;
+    text-transform: uppercase;
+    border: 1px solid #fff;
+    padding: 4px 8px;
+    font-size: 0.875rem;         
+    font-weight: 400;
+    display: inline-block;
+    letter-spacing: 1px;
+    margin: 0.5rem 0 0;         
+}
+
+.watch-now_trailer a {
+    color: #fff;
+    cursor: pointer;
+}
+
+.color_docuserie        { background-color: #B06565; }
+.color-docuserie_text   { color: #B06565; }
+.color_programas        { background-color: #4A7FA5; }
+.color-programas_text   { color: #4A7FA5; }
+.color_documoda         { background-color: #8B5E3C; }
+.color-documoda_text    { color: #8B5E3C; }
+
+
+.grid-proximamente {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;                    
+    margin-bottom: 1.875rem;    
+}
+
+.grid-proximamente figure img {
+    width: 100%;
+}
+
+.coming_soon-data {
+    font-size: 1.2rem;          
+    font-weight: 400;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: #fff;
+    padding: 0.25rem;           
+    letter-spacing: 1px;
+}
+
+.estreno {
+    font-size: 0.95rem;           
+    font-weight: 400;
+    text-align: center;
+    text-transform: uppercase;
+    color: #fff;
+    letter-spacing: 1px;
+    padding-top: 0.7rem;       
+}
+
+.estreno_subtitle {
+    font-size: 0.875rem;          
+    font-weight: 400;
+    text-align: center;
+    color: #989898;
+    padding-bottom: 0.625rem;   
+    letter-spacing: 1px;
+}
+
+
+@media (min-width: 600px) {
+
+    .logo_header { width: 45%; }
+
+    .subtitle { font-size: 1.1rem; }      
+
+    .grid-estrenos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .programa-item {
+        grid-template-columns: 5fr 7fr;
+        gap: 1rem;                         
+        align-items: start;
+    }
+
+    .text_images { margin-top: 0; }
+
+    .grid-proximamente {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .estreno_subtitle { padding-bottom: 1.25rem; }  
+
+    .grid-estrenos figcaption p { font-size: 0.75rem; }  
+
+    .watch-now_trailer { font-size: 0.75rem; }            
+}
+
+
+@media (min-width: 960px) {
+
+    section + section { margin-top: 3rem; }  
+
+    .logo_header { width: 35%; }
+
+    .subtitle { font-size: 1.5rem; }      
+
+    h2.programacion {
+        font-size: 2.25rem;              
+        text-align: left;
+    }
+
+    h3.programacion_subhead {
+        font-size: 1.4rem;                
+        margin: 0.5rem 0 0.8rem;         
+    }
+
+    .svg__logo-short { width: 14px; }    
+
+    .text_images { margin-top: 0.25rem; }  
+
+    .text_images h4 {
+        font-size: 1.3rem;              
+        margin-left: 0.5rem;             
+    }
+
+    .text_images .button { font-size: 1rem; }   
+
+    .grid-estrenos figcaption h4 { font-size: 1.2rem; }   
+
+    .grid-estrenos figcaption p { font-size: 0.8rem; }  
+
+    .watch-now { padding: 4px 8px; }
+
+    .watch_images img { padding-bottom: 0; }             
+
+    .estreno { padding: 0.95rem 0 0.2rem; }             
+
+    .text_images p {
+        font-size: 0.95rem;             
+        line-height: 1.7;               
+        padding: 0.5rem 0;
+    }
+}

@@ -1,0 +1,128 @@
+@import url("https://use.typekit.net/mcz5tae.css");
+
+
+header h1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  padding: 3rem 0 2rem 0;
+  font-family: futura-pt, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 2.5rem;
+}
+
+.register_button {
+  background-color: #CC0000;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 15px;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-family: futura-pt, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  border-radius: 7px;
+  height: 46px;
+                 
+}
+
+.texto_registro  {
+  font-family: futura-pt, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2.3rem;
+  text-align: center;
+  margin:0 auto;
+  color: #707070;
+
+}
+.center {
+  text-align: center;
+  padding: 3rem 0;
+}
+.pad-3{
+ padding: 4rem 0 8rem 0;
+}
+form { 
+  margin: 0 auto;
+  width: 100%;  
+}
+
+label {
+  margin-left: 1rem;
+  font-size: 1.3rem;
+  letter-spacing: .5px;
+  padding: .15rem;
+  display:block;
+  width: 100%;
+  font-family: futura-pt, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+input {
+  margin-bottom:10px; 
+  width: 100%;
+  padding: 3%;
+  border: 1px solid #C6C6C6;
+}
+
+input:focus {
+  background-color: #F2F2F2;
+}
+#tabla {
+  font-family: futura-pt, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 1px;
+  font-size: 1.6rem;
+}
+
+#tabla-formulario {
+  max-width: 100%;
+  margin: 0 auto;
+}
+.account_benefits h2 {
+  letter-spacing: 1px;
+  font-family: futura-pt, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 1.7rem;
+  padding-top: 3rem;
+  
+}
+.sign_in {
+  color: #cc0000;
+}
+
+
+
+@media screen and (min-width: 992px){
+
+  header h1 {
+    font-size: 3.2rem;
+  }
+
+  .texto_registro  {
+    max-width: 50%;
+  }
+  #tabla-formulario {
+    max-width: 50%;
+  }
+  .account_benefits {
+    max-width: 50%;
+    margin: 0 auto;
+  }
+
+
+}
+
+
+
+
+
+
+
+

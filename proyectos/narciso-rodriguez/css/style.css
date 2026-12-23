@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── ACCESIBILIDAD ── */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    position: relative;
+    background: #fff;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: #f2f2f2;
+    z-index: -1;
+}
+
+/* ── PAGE WRAPPER ── */
+.page {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* ── HEADER ── */
+.page-header {
+    text-align: center;
+    padding: 2rem 0 0;
+}
+
+.page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding-bottom: 1.5rem;
+}
+
+.logo {
+    padding-bottom: 2rem;
+}
+
+.logo img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ── MAIN LAYOUT — mobile: single column ── */
+.page-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+/* ── PERFUME IMAGE ── */
+.narciso {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    padding-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.narciso img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ── FORM COLUMN ── */
+.form-wrap {
+    width: 100%;
+    max-width: 500px;
+    overflow: visible;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+    position: relative;
+}
+
+form {
+    position: relative;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 1px 8px -3px #ccc;
+    overflow: visible;
+}
+
+/* ── FLOWER DECORATION — hidden on mobile ── */
+.background__image {
+    display: none;
+    position: absolute;
+    z-index: 10;
+    pointer-events: none;
+    right: -60px;
+    top: -50px;
+}
+
+.background__image img {
+    display: block;
+    height: auto;
+}
+
+/* ── FORM HEADING ── */
+.formulario {
+    position: relative;
+    text-align: center;
+    padding: 2.5rem 1rem 0;
+}
+
+.formulario h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    font-weight: 400;
+    color: #737373;
+    letter-spacing: 1.5px;
+    padding-bottom: .6rem;
+}
+
+.required-note {
+    font-size: 0.72rem;
+    color: #999;
+    margin-bottom: 0.5rem;
+}
+
+.required-star {
+    color: #c00;
+    margin-left: 2px;
+}
+
+/* ── FORM FIELDS ── */
+.form-fields {
+    max-width: 90%;
+    margin: 0 auto;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+
+label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    padding: .15rem 0;
+    margin-top: .6rem;
+}
+
+input[type="text"],
+input[type="email"] {
+    display: block;
+    width: 100%;
+    padding: .55rem 1rem;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 0.85rem;
+    font-family: 'Montserrat', sans-serif;
+    transition: border-color .2s, background-color .2s;
+}
+
+input:focus {
+    background-color: #f2f2f2;
+    outline: none;
+    border-color: #888;
+}
+
+/* Estado de error (cuando el campo es inválido y ya fue tocado) */
+input:not(:placeholder-shown):invalid {
+    border-color: #c00;
+    background-color: #fff8f8;
+}
+
+/* ── FECHA (fieldset) ── */
+.fieldset-fecha {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.fieldset-fecha legend {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    padding: .15rem 0;
+    margin-top: .6rem;
+    margin-bottom: 0;
+    width: 100%;
+}
+
+.fecha-wrap {
+    display: flex;
+    gap: .5rem;
+    margin-bottom: 8px;
+}
+
+.fecha-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.fecha-wrap .fecha {
+    width: 100%;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+/* Filas de dos campos */
+.row-half {
+    display: flex;
+    gap: .6rem;
+}
+
+.half {
+    flex: 1;
+    min-width: 0;
+}
+
+.half label {
+    margin-top: .6rem;
+}
+
+.half input {
+    width: 100%;
+    padding: .55rem 1rem;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 0.85rem;
+    font-family: 'Montserrat', sans-serif;
+    transition: border-color .2s, background-color .2s;
+}
+
+/* Checkbox */
+.checkbox-wrap {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin: 1.2rem 0;
+}
+
+#box1 {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    cursor: pointer;
+    margin: 0;
+    accent-color: #000;
+}
+
+#box1:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+.BPI {
+    font-size: 0.8rem;
+    color: #737373;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 400;
+    margin-top: 0;
+}
+
+.BPI a {
+    color: #737373;
+    text-decoration: underline;
+}
+
+.BPI a:hover,
+.BPI a:focus {
+    color: #000;
+}
+
+/* Submit */
+.submit-wrap {
+    text-align: center;
+    padding: 1rem 0 2rem;
+}
+
+button[type="submit"] {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: .7rem 3rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+button[type="submit"]:hover {
+    background: #333;
+}
+
+button[type="submit"]:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 3px;
+}
+
+/* ══════════════════════════════════════
+   TABLET  ≥ 601px
+══════════════════════════════════════ */
+@media (min-width: 601px) {
+
+    .page-header h1 {
+        font-size: 2.2rem;
+        padding-bottom: 2rem;
+    }
+
+    .background__image {
+        display: block;
+        right: -49px;
+        top: -28px;
+    }
+
+    .background__image img {
+        max-width: 100px;
+    }
+}
+
+/* ══════════════════════════════════════
+   DESKTOP  ≥ 993px
+══════════════════════════════════════ */
+@media (min-width: 993px) {
+
+    .page-header {
+        padding: 3rem 0 0;
+    }
+
+    .page-header h1 {
+        font-size: 3.8rem;
+    }
+
+    .page-main {
+        flex-direction: row;
+    }
+
+    .narciso {
+        flex: 1;
+        width: auto;
+        max-width: none;
+        margin: 0;
+        padding-top: 0;
+        align-items: flex-start;
+        justify-content: center;
+    }
+
+    .form-wrap {
+        flex: 1;
+        max-width: 500px;
+        padding-top: 4rem;
+        padding-bottom: 8rem;
+    }
+
+    .background__image {
+        right: -74px;
+        top: -42px;
+    }
+
+    .background__image img {
+        max-width: 150px;
+    }
+}

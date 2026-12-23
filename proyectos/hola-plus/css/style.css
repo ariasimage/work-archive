@@ -1,0 +1,563 @@
+
+@import url("https://use.typekit.net/ysr4oxy.css");
+
+html {
+    font-size: 16px;
+}
+
+img {
+  width: 100%
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.p-top {
+  padding-top: 60px;
+}
+
+.p-bottom {
+  padding-bottom: 90px;
+}
+
+.p-bottom-2 {
+  padding-bottom: 50px;
+}
+
+.first-block {
+    height: 55vh;
+    background: rgba(0,0,0,0) url(../img/silva-desktop.jpg) no-repeat right / cover;
+    position: relative;
+}
+
+.first-block:before {
+	content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(255 255 255 / 65%);
+	
+}
+
+.first-block__logo-opening {
+    position: relative;
+    max-width: 525px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 52px 0 17px 0;
+}
+
+.first-block__logo-opening svg{
+	width: 176px;
+    padding-left: 12px;
+    display: block;
+	
+}
+
+.first-block__subscribe {
+	font-family: "futura-pt-condensed", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0C0D34;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    letter-spacing: 0.020em;
+    margin-top: 10px;
+    padding-left: 7px;
+}
+
+
+.first-block__opening {
+	font-family: "futura-pt-condensed", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0C0D34;
+    font-size: 1.6rem;
+    margin: 0 auto;
+    line-height: 1.111em;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.second-block__opening {
+	max-width: 525px;
+	width: 90%;
+	text-align: center;
+    margin: 0 auto;
+}
+
+.first-block__opening em{
+	color:#CC1716;
+}
+
+.choose_plan{
+    display: flex;
+    text-align: center;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+.choose_plan header h2,
+.content_lust-end{
+	font-family: "lust", serif;
+	font-size: 2.3rem;
+	line-height: 1.229em;
+	letter-spacing: 0;
+	margin: 0 auto .2rem auto;
+}
+
+.content_lust-end {
+	text-align: center;
+	padding: 6rem 0;
+}
+.choose_plan .row_box{
+	display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.choose_plan .box{
+	background-color: #FFF;
+	border-radius: 25px;
+	border: 1px solid #CCC;
+	box-shadow: 0px 3px 20px #0000003E;
+	z-index: 1;
+	max-width: 336px;
+	width:100%;
+	margin:1rem .5rem 2rem;
+}
+
+.choose_plan .box__grey {
+	background-color: #EBEBEB;
+}
+.subscription__type-grey{
+	font-family: "futura-pt-condensed", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0C0D34;
+    font-size: 1.9rem;
+    letter-spacing: 0.040em;
+    line-height: 1.105em;
+    margin: 1.313rem .5rem 1rem .5rem;
+    text-transform: uppercase;
+}
+
+.choose_plan .box:nth-child(2){
+	border: 1px solid #CC0000;
+}
+
+.subscription__type-img{
+	max-width: 143px;
+    display: block;
+    margin: 0 auto 2rem auto;
+}
+
+.choose_plan .box:nth-child(2) .subscription__offer{
+	font-size:2.5rem;
+	line-height:0.750em;
+
+}
+
+.choose_plan .box .subscription__type{
+	font-family: "lust", serif;
+	color: #0C0D34;
+	font-size: 2.1rem;
+	letter-spacing: 0.040em;
+	line-height: 1.105em;
+	margin: 1.313rem 0 0 0;
+}
+
+.choose_plan .box .subscription__type:after,
+.choose_plan .box .subscription__type-grey:after{
+	content:'';
+	display:block;
+	background-color: #CC0000;
+	height: 4px;
+	width:80px;
+	margin: 1rem auto 1.125rem auto;
+}
+
+.choose_plan .box, .choose_plan .box .subscription__offer-post{
+	font-family: "futura-pt-condensed", sans-serif;
+	color: #626262;
+	font-size: 1.5rem;
+	line-height: 1.875rem;
+	font-weight: 700;
+}
+
+.choose_plan .box .subscription__offer{
+	font-size: 4rem;
+	line-height: 0.5;
+	color: #CC0000;
+	font-family: "source-sans-pro",sans-serif;
+	font-weight:700;
+}
+
+.second-block__opening-suscription{
+	width: 80%;
+	margin: 0 auto;
+}
+
+.second-block__logo-link {
+	text-decoration: none;
+}
+
+.second-block__logo-link svg {
+	width: 160px;
+    vertical-align: middle;
+}
+
+.choose_plan .box .price{
+	position: relative;
+}
+
+.choose_plan .box .price:before {
+		content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border: 2px solid #CC0000;
+    width: 52px;
+    transform: translate(-50%,-50%) rotate(345deg);
+}
+
+.choose_plan .box .subscription__feat-list{
+	font-family: "futura-pt", sans-serif;
+    font-weight: 500;
+	font-size: 1.25rem;
+	line-height: 1.200em;
+	letter-spacing: 0.020em;
+	margin: 2.125rem 2rem 2.125rem 2rem;
+	text-align:left;
+	list-style: none;
+	padding: 0;
+}
+
+.choose_plan .box .subscription__feat-list li{
+	position:relative;
+	padding-left: 1.5em;
+	margin-bottom: 0.625rem;
+}
+	
+	
+.choose_plan .box .subscription__feat-list li:after {
+      content: '';
+      height: 0.5rem;
+      width: 0.5rem;
+      background: #D2153A;
+      display: block;
+      position: absolute;
+      transform: rotate(45deg);
+      top: 0.5rem;
+      left: 0;
+}
+
+.choose_plan .box .subscription__button,
+.subscription__button{
+	padding: 0 2rem;
+    font-size: 2rem;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #fff;
+    background-color: #c00;
+    font-family: "futura-pt-condensed",sans-serif;
+    font-weight: 700;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0;
+    line-height:1.35em;
+    display: block;
+    max-width: 200px;
+    margin: 0 auto 2rem auto;
+  }
+  .subscription__button {
+	  margin: 0 auto;
+  }
+  
+.start__session{
+  	text-align: center;
+    color: #666666;
+    position: relative;
+    margin:2.125rem 0 2.25rem 0;
+    font-family: "futura-pt-condensed", sans-serif;
+    width: 100%;
+    font-size: 1.5rem;
+    letter-spacing: .04rem;
+ }
+.start__session-link{
+	 color: #CC1716;
+	 text-transform: uppercase;
+	 text-decoration: underline;
+	 letter-spacing: .09rem;
+ }
+ 
+ .contact {
+  background-color: #0C0D34;
+  
+}
+
+.contact_content {
+    text-align: center;
+    margin: 0 auto;
+    padding: 1rem 0;
+}
+
+.contact_content svg {
+  width: 300px;
+}
+
+.free-trial-free {
+	font-family: "futura-pt-condensed", sans-serif;
+	color: #CC1716;
+	width: 100%;
+    font-size: 1.6rem;
+}
+
+.free-trial_content{
+	background-color: #F7F7F7;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.content-black{
+	font-family: "futura-pt-condensed", sans-serif;
+    font-size: 1.6rem;
+    color: #000;
+}
+
+.svg__logo-short {
+  width: 37px;
+    vertical-align: bottom;
+}
+
+.content-grey{
+  color: #7F7F7F;
+}
+
+.devider{
+   border-bottom: 1px solid #cc0000;
+    width: 200px;
+    margin: 0 auto;
+}
+
+.features {
+	display: flex;
+    flex-wrap: wrap;
+    max-width: 1130px;
+    margin: 10px auto 50px auto;
+    justify-content: center;
+}
+
+.feature.feature-bg-left {
+    width: 283px;
+    height: 256px;
+    min-height: 222px;
+    margin: 20px auto;
+    padding: 0;
+    background: rgba(0,0,0,0) url(../img/bg-left.png) no-repeat center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.feature.feature-bg-right {
+    width: 283px;
+    height: 256px;
+    min-height: 222px;
+    margin: 20px auto;
+    padding: 0;
+    background: rgba(0,0,0,0) url(../img/bg-right.png) no-repeat center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+
+.feature__icon {
+    display: block;
+    margin: 0 auto;
+}
+.feature__icon-key{
+	width: 95px;
+}
+.feature__icon-logos{
+	width: 185px;
+	margin-right: 34px;
+}
+.feature__icon-book-open{
+	width: 91px;
+	margin-right: 78px;
+}
+.feature__icon-pen{
+	width: 79px;
+	margin-right: 117px;
+}
+.feature__icon-archives{
+	width: 97px;
+	margin-right: 107px;
+}
+.feature__icon-envelope{
+	width: 95px;
+	margin-right: 105px;
+}
+
+.feature__text {
+	font-family: "futura-pt", sans-serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    line-height: 1.200em;
+    letter-spacing: 0.020em;
+    width: 75%;
+    margin: 0 auto;
+}
+
+.feature__text span {
+	font-family: "futura-pt", sans-serif;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.exclusive__benefits{
+	text-align: center;
+	font-family: "futura-pt", sans-serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    padding: 0 15px;
+    margin: 30px auto;
+}
+
+.exclusive__benefits-text{
+	font-family: "futura-pt", sans-serif;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #c00;
+    text-decoration: underline;	
+}
+
+.exclusive__benefits-contact span {
+	font-family: "futura-pt", sans-serif;
+    font-weight: 900;
+    letter-spacing: 1px
+}
+
+.subscribe_plus-end {
+  font-family: "futura-pt-condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 1.6rem;
+  margin: 0 auto;
+  letter-spacing: 1px;
+  line-height: 1;
+  padding-bottom: 1rem;
+
+}
+.subscribe_plus strong,
+.subscribe_plus-end strong {
+  color: #CC0000;
+}
+
+.scroll svg {
+    position: absolute;
+    bottom: 4rem;
+    left: 50%;
+    height: 70px;
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+.questions {
+  background-color: #fff;
+  position: relative;
+}	
+
+
+@media only screen and (min-width: 769px) {
+	
+
+	.first-block {
+		height: 75vh;
+		background: rgba(0,0,0,0) url(../img/silva-desktop.jpg) no-repeat top right / cover;
+	}
+	.first-block__subscribe {
+		font-size: 2.563rem;
+		margin: 0.6875rem auto;
+		line-height: 1.268em;
+		text-align: center;
+	}
+	.first-block__logo-opening svg{ 
+		width: 469px;
+		margin: 0 auto;
+	}
+	.first-block__opening {
+		font-size: 2.25rem;
+		letter-spacing: 0.016em;
+		text-align: center;
+		padding-top: 0;
+	}
+	.choose_plan header h2,
+	.content_lust-end{
+		font-size: 3rem;
+	}
+	
+	.choose_plan .box .subscription__type{
+		font-size: 2.3rem;
+	}
+	
+	.choose_plan header h2,
+	.content_lust-end{
+		margin: 0 auto 1rem auto;
+	}
+	
+	.contact_content {
+   		 width: 65%;
+  
+  	}
+
+
+  	.contact_content svg {
+    	width: 400px;
+  	}
+
+   .subscribe_plus-end {
+    	font-size: 2.225rem;
+		width: 100%;
+  	}
+
+  	.first-block__logo-opening {
+    	padding: 52px 0;
+	}	
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

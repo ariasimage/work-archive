@@ -1,0 +1,85 @@
+@import url("https://use.typekit.net/mcz5tae.css");
+
+
+header h1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  padding: 3rem 0 2rem 0;
+  font-family: futura-pt, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 2.5rem;
+}
+
+.register_button {
+  background-color: #CC0000;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 15px;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-family: futura-pt, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  border-radius: 7px;
+  height: 46px;
+                 
+}
+.account_benefits {
+  font-family: futura-pt, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 1.6rem;
+  text-align: left;
+  color: #cc0000;
+  margin: 5rem auto;
+}
+.texto_registro  {
+  font-family: futura-pt, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2.3rem;
+  text-align: center;
+  margin:0 auto;
+  color: #707070;
+
+}
+.center {
+  text-align: center;
+  padding: 3rem 0;
+}
+.pad-3{
+  padding: 1rem 0;
+}
+
+
+
+@media screen and (min-width: 992px){
+
+
+  .account_benefits {
+    
+    font-size: 1.8rem;
+    text-align: center;;
+  }
+
+  header h1 {
+    font-size: 3.2rem;
+  }
+
+  .texto_registro  {
+    max-width: 54%;
+  }
+
+
+}
+
+
+
+
+
+
+
+
